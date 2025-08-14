@@ -1,0 +1,1 @@
+Data associated with the paper, Wu et al., Autism-associated Scn2a haploinsufficiency disrupts in vivo dendritic signaling and impairs flexible decision-making. bioRxiv (2025).
